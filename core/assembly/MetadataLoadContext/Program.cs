@@ -8,6 +8,7 @@ namespace MetadataLoadContextSample
 {
     class Program
     {
+        //comment added
         static int Main(string[] args)
         {
             if (args.Length < 1)
